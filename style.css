@@ -1,0 +1,669 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+body{
+    background-image: url(https://tortok.com/wp-content/uploads/2026/05/Tortok-BG.png);
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+
+
+/* Header Part Start */
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+header ul li{
+    padding: 20px;
+    cursor: pointer;
+}
+header ul li a{
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: rgba(10, 10, 10, 0.8);
+    text-decoration: none;
+    transition: all .2s linear;
+}
+header ul li:hover > a, header ul li .active{
+    color: brown;
+}
+header button{
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: white;
+    background-color: black;
+    padding: 13px 35px 13px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all .2s linear;
+}
+header button:hover{
+    background-color: #f55d2d;
+    transform: scale(1.05);
+}
+/* Header Part End */
+
+
+
+/* Section-1 Part Start */
+.zero{
+    width: 100%;
+    height: 550px;
+    text-align: center;
+}
+.zero h1{
+    font-size: 70px;
+    font-family: normal;
+    font-weight: 600;
+    font-style: italic;
+    color: #0700FF;
+    padding-top: 120px;
+}
+.zero h2{
+    font-size: 70px;
+    font-weight: 600;
+    margin-top: 30px;
+    opacity: 0.9;
+}
+.zero p{
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 140px;
+}
+/* Section-1 Part End */
+
+
+
+/* Section-2 Part Start */
+.photo{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+.photo div{
+    width: 225px;
+    height: 90px;
+    overflow: hidden;
+}
+.photo img{
+    width: 225px;
+    height: 95px;
+    object-fit: cover;
+    opacity: 0.6;
+    transition: all .1s linear;
+}
+.photo div:hover > img{
+    opacity: 1;
+}
+/* Section-2 Part End */
+
+
+
+/* Section-3 Part Start */
+.about{
+    width: 100%;
+    height: 900px;
+    margin-top: 80px;
+    background-color: white;
+}
+.about .about-text{
+    width: 97%;
+    margin: auto;
+}
+.about .about-text h5{
+    font-size: 15px;
+    font-family: normal;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.about .about-text h1{
+    font-size: 45px;
+    font-weight: 600;
+    margin-top: 30px;
+    line-height: 1.7;
+}
+.about .about-text .span-1{
+    font-size: 50px;
+    font-family: "IBM Plex serif";
+    font-weight: 500;
+    font-style: italic;
+}
+.about .about-text .span-2{
+    padding: 8px 12px;
+    background-color: #22D181;
+    border-radius: 8px;
+}
+.about .about-pic{
+    width: 97%;
+    margin: auto;
+    margin-top: 70px;
+    display: flex;
+    gap: 20px;
+}
+.about .about-pic .video, .picture{
+    width: 50%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.about .about-pic .video{
+    height: 380px;
+    position: relative;
+}
+.about .about-pic .video iframe{
+    width: 720px;
+    height: 550px;
+    position: absolute;
+    top: -75px;
+    border: none;
+}
+.about .about-pic .picture{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.about .about-pic .picture div{
+    width: 48%;
+    height: 250px;
+    margin-bottom: 20px;
+    border: 0.5px solid rgba(10, 10, 10, 0.1);
+    border-radius: 10px;
+}
+.about .about-pic .picture div h1{
+    font-size: 50px;
+    margin-top: 15px;
+    margin-left: 25px;
+}
+.about .about-pic .picture div h2{
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-left: 30px;
+    opacity: 0.9;
+}
+.about .about-pic .picture div p{
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 30px;
+    margin-left: 30px;
+    line-height: 1.4;
+}
+/* Section-3 Part End */
+
+
+
+/* Section-4 Part Start */
+.service{
+    width: 100%;
+    height: auto;
+}
+.service .service-text h5{
+    font-size: 14px;
+    font-family: normal;
+    font-weight: 600;
+    text-align: center;
+    word-spacing: 1px;
+}
+.service .service-text h1{
+    width: 70%;
+    font-size: 50px;
+    font-weight: 600px;
+    text-align: center;
+    line-height: 1.4;
+    margin: auto;
+    margin-top: 25px;
+    opacity: 0.9;
+}
+.service .service-text span{
+    font-size: 50px;
+    font-family: "IBM Plex serif";
+    font-weight: 500;
+    font-style: italic;
+}
+.service .box{
+    width: 85%;
+    margin: auto;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.service .box div{
+    width: 32%;
+    padding: 25px;
+    overflow: hidden;
+    border: 1px solid rgba(10, 10, 10, 0.7);
+    transition: all .2s linear;
+}
+.service .box img{
+    width: 318px;
+    height: 212px;
+    object-fit: cover;
+}
+.service .box h1{
+    width: 70%;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px;
+    margin: 10px auto;
+    border-bottom: 2px solid;
+    opacity: 0.9;
+}
+.service .box p{
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    opacity: 0.7;
+}
+.service .box div:hover{
+    box-shadow: 0px 0px 15px 2px gray;
+}
+.service button{
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+    background-color: black;
+    padding: 13px 30px;
+    margin-top: 60px;
+    margin-left: 45%;
+    margin-bottom: 50px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all .2s linear;
+}
+.service button:hover{
+    border-radius: 40px;
+    background-color: #22D181;
+}
+/* Section-4 Part End */
+
+
+
+/* Section-5 Part Start */
+.process{
+    width: 100%;
+    height: auto;
+}
+.process .type-1{
+    width: 96%;
+    margin: auto;
+}
+.process .type-1 h5{
+    font-size: 14px;
+    font-family: normal;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding-top: 60px;
+}
+.process .type-1 h2{
+    font-size: 50px;
+    font-weight: 600;
+    word-spacing: -5px;
+    line-height: 1.5;
+    margin-top: 35px;
+    opacity: 0.9;
+}
+.process .type-1 span{
+    font-family: "IPM Plex serif";
+    font-weight: 500;
+    font-style: italic;
+}
+.process .type-2{
+    width: 96%;
+    margin: auto;
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.process .type-2 div{
+    width: 50%;
+    height: 200px;
+}
+.process .type-2 h3{
+    font-size: 40px;
+    font-family: "IBM Plex serif";
+    font-weight: 500;
+    font-style: italic;
+    word-spacing: 35px;
+    margin-top: 20px;
+}
+.process .type-2 .num{
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    color: white;
+    background-color: #22D181;
+    padding: 5px 8px;
+}
+.process .type-2 .nam{
+    font-family: "IBM Plex serif";
+    background-color: #22D181;
+}
+.process .type-2 p{
+    width: 70%;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.7;
+    opacity: 0.9;
+    margin-top: 25px;
+    margin-left: 80px;
+}
+/* Section-5 Part End */
+
+
+
+/* Section-6 Part Start */
+.project{
+    width: 100%;
+    height: 900px;
+    background-color: rgb(209, 206, 206);
+    margin-top: 40px;
+}
+.project h5{
+    font-size: 15px;
+    font-family: normal;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    padding-top: 80px;
+}
+.project h1{
+    font-size: 50px;
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+}
+.project span{
+    font-family: "IBM Plex serif";
+    font-weight: 600;
+    font-style: italic;
+    color: yellow;
+}
+.project ul{
+    list-style: none;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.project ul li{
+    font-size: 17px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: #0700FF;
+    background-color: transparent;
+    padding: 8px 20px;
+    border: 1px solid #7e7da5;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all .2s linear;
+}
+.project ul li:hover{
+    color: white;
+    background-color: #0700FF;
+}
+.project .project-pic{
+    width: 85%;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.project .project-pic img{
+    width: 33%;
+    object-fit: cover;
+}
+/* Section-6 Part End */
+
+
+
+/* Section-7 Part Start */
+.client{
+    width: 100%;
+    height: 600px;
+}
+.client h5{
+    font-size: 15px;
+    font-family: normal;
+    text-transform: uppercase;
+    word-spacing: 1px;
+    padding-top: 80px;
+    margin-left: 20px;
+}
+.client h1{
+    font-size: 45px;
+    word-spacing: -5px;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.client span{
+    font-family: "IBM Plex serif";
+    font-weight: 500;
+    font-style: italic;
+}
+.client .review{
+    width: 100%;
+    margin-top: 90px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.client .review div{
+    width: 32%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 2px gray;
+    position: relative;
+}
+.client .review p{
+    width: 80%;
+    font-size: 16px;
+    text-align: center;
+    margin: 70px auto;
+}
+.client .review img{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -85px;
+    left: 50%;
+    transform: translate(-50px, -50px);
+}
+.client .review h6{
+    font-size: 15px;
+    line-height: 1.4;
+    position: absolute;
+    bottom: -90px;
+    left: 40%;
+}
+.client .review span{
+    font-style: normal;
+    text-transform: capitalize;
+    opacity: 0.7;
+}
+/* Section-7 Part End */
+
+
+
+/* Section-8 Part Start */
+.contact{
+    width: 80%;
+    height: 530px;
+    background-color: rgb(235, 237, 240);
+    border: 1px solid rgba(10, 10, 10, 0.1);
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 1px gray;
+    margin: 50px auto;
+}
+.contact h5{
+    font-size: 15px;
+    font-family: normal;
+    text-transform: uppercase;
+    word-spacing: 2px;
+    margin-top: 60px;
+    margin-left: 40px;
+}
+.contact h1{
+    font-size: 50px;
+    word-spacing: -5px;
+    line-height: 1.4;
+    margin-top: 30px;
+    margin-left: 40px;
+    opacity: 0.8;
+}
+.contact span{
+    font-family: "IBM Plex serif";
+    font-style: italic;
+    color: #22D181;
+    opacity: 1;
+}
+.contact button{
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+    background-color: black;
+    padding: 25px 130px;
+    margin-top: 50px;
+    margin-left: 40px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all .3s linear;
+}
+.contact button:hover{
+    color: black;
+    background-color: #22D181;
+}
+/* Section-8 Part End */
+
+
+
+/* Footer Part Start */
+footer{
+    width: 95%;
+    height: 550px;
+    background-color: #181818;
+    margin: 50px auto;
+    border: 10px solid #181818;
+    border-radius: 10px;
+}
+footer .gmail{
+    width: 100%;
+    height: 150px;
+    background-color: #22D181;
+}
+footer .gmail h4{
+    font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+    padding-top: 45px;
+}
+footer .footer-nav{
+    width: 100%;
+    height: 120px;
+    color: white;
+    background-color: #181818;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+footer .footer-nav ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+footer .footer-nav ul li{
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all .2s linear;
+}
+footer .footer-nav ul li:hover{
+    color: #22D181;
+}
+footer .btn{
+    width: 100%;
+    height: 100px;
+    background-color: #181818;
+}
+footer .btn button{
+    font-size: 15px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 13px 45px;
+    margin-left: 42%;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all .2s linear;
+}
+footer .btn button:hover{
+    color: white;
+    background-color: #22D181;
+}
+footer hr{
+    color: white;
+    opacity: 0.3;
+}
+footer .icon{
+    width: 100%;
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+footer .icon i{
+    width: 40px;
+    font-size: 18px;
+    color: black;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all .2s linear;
+}
+footer .icon i:hover{
+    color: white;
+    background-color: #22D181;
+}
+footer p{
+    font-size: 14px;
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+}
+/* Footer Part End */
